@@ -1,6 +1,6 @@
 # Hacker News Clone
 
-A Hacker News-inspired web application written in Go. This is a learning project for practicing Go concepts such as HTTP handlers, middleware, HTML templates, sessions, authentication, and SQLite repositories without using a web framework taught by [Joseph Abah](https://github.com/joefazee).
+A Hacker News-inspired web application written in Go. This is a learning project for practicing Go concepts such as HTTP handlers, middleware, HTML templates, sessions, authentication, and SQLite repositories without using a web framework.
 
 ## Features
 
@@ -27,7 +27,7 @@ The SQLite database driver is `github.com/mattn/go-sqlite3`, so CGO must be enab
 Clone the repository and start the application:
 
 ```bash
-git clone https://github.com/Dapo-Obembe/hnews-golang.git
+git clone https://github.com/Dapo-Obembe/hnews-golang-project.git
 cd hnews-golang
 go mod tidy
 go run .
